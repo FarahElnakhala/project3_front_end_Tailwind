@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tailwind CSS</title>
+     <link rel="stylesheet" href="css/all.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+<header class="w-full min-h-14 px-4 sm:px-6 lg:px-10 py-3 bg-slate-900 text-slate-100 flex flex-col md:flex-row items-center justify-between gap-4">  <div class="inline"> 
+    <h2 class="inline text-xl font-bold">Product Studio</h2>
+    <h2 class="inline font-light text-slate-500 bg-slate-800 rounded-2xl">Veloce</h2>
+  </div>
+<ul class="flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm">
+      <li class="space-x-5 inline">
+      <a href="" class=" hover:text-emerald-400"> Home</a>
+      <a href="" class=" hover:text-emerald-400">Capabilities</a>
+      <a href="" class=" hover:text-emerald-400">Projects</a>
+      <a href="" class=" hover:text-emerald-400">Our Team</a>
+      <a href="" class=" hover:text-emerald-400">Contact</a></li>
+  </ul>
+  <button class="px-4 py-2 rounded-xl bg-emerald-500 text-slate-950 hover:bg-emerald-400">Start a Project</button>
+
+</header>
+<!-- //////////////////////////////////////////////////////////////////// -->  
+<section class="w-full min-h-screen px-4 sm:px-8 lg:px-12 py-12 bg-slate-950 flex flex-col lg:flex-row items-center justify-center gap-10">
+
+<div class="w-full max-w-2xl h-fit p-3 space-y-4 text-slate-100">
+      <h2 class="inline text-4xl font-bold ">We Design & Ship Smart Digital Products</h2>
+    <p class=" text-xl mt-7">From rapid MVP prototypes to scalable web and mobile platforms, we turn ambitious ideas into fast, user-loved software.</p>
+    <ul class="font-medium space-x-3 text-sm  mt-7">
+      <li class="inline"><i class="fa-solid fa-check bg-emerald-500/20 text-emerald-400 rounded-2xl p-1 "></i> 45+ Products</li>
+      <li class="inline"><i class="fa-solid fa-check bg-emerald-500/20 text-emerald-400 rounded-2xl p-1 "></i> 99.9% Uptime</li>
+      <li class="inline"><i class="fa-solid fa-check bg-emerald-500/20 text-emerald-400 rounded-2xl p-1"></i> Senior Devs</li>
+    </ul>
+    <button class="w-fit h-8 px-2 mr-5 mt-4 rounded-xl inline text-slate-950 bg-emerald-500 hover:bg-emerald-400">Build With Us</button>
+    <button class="w-fit h-8 px-2 mt-4 rounded-xl inline text-slate-100 bg-slate-800 hover:bg-slate-700"><i class="fa-solid fa-play"></i> Explore Demos</button>
+  </div>
+  <div class="w-full max-w-xl lg:mt-0">
+  <div class="w-full aspect-[4/3] max-w-md rounded-2xl relative shadow-2xl shadow-emerald-500/10 bg-gradient-to-br from-emerald-500 to-teal-700">
+    <i class="fa-solid fa-arrow-trend-up  ml-50 mt-40 text-5xl text-amber-50"></i>
+    <div class="w-38 h-16 top-76
+     right-90 rounded-2xl absolute shadow-emerald-500/10 shadow-2xl bg-gradient-to-br from-emerald-500 to-teal-700">
+    <i class="fa-solid fa-users inline ml-5 mt-4 "></i>
+    <div class="inline text-center">
+      <h2 class="inline ">Launch Speed</h2><h2>3x Faster</h2>
+    </div>
+    </div>
+  </div>
+  </div>
+</section>
+
+<!-- //////////////////////////////////////////////////////////////////// -->
+
+<section class="w-full min-h-150 p-10 bg-slate-50 relative">
+  <div class="text-center text-2xl">
+    <h2 class="font-bold text-4xl">What We Build</h2>
+    <p>End-to-end product engineering tailored for startups and growing tech teams.</p>
+    <h2 class="w-24 h-1 mx-auto mt-3 mb-2 bg-emerald-500"></h2>  </div>
+
+  <div class="w-full max-w-7xl mx-auto px-4 py-10 grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
+   
+  <div class="w-full min-h-80 p-5 space-y-2 bg-slate-900 border border-slate-800 text-slate-100 hover:shadow-emerald-500/50 hover:shadow-2xl hover:scale-105 ease-in-out transition-transform duration-300">
+    <h2><i class="fa-solid fa-star bg-emerald-500/20 text-emerald-400 rounded-2xl text-2xl p-1 "></i></h2>
+    <h2  class="text-2xl font-bold">UI/UX Product Design</h2>
+    <p>Intuitive interfaces and design systems crafted for clarity, speed, and effortless user onboarding.</p>
+    <ul class="text-lg font-bold  mt-10 ">
+      <li><i class="fa-solid fa-check"></i> Interactive Wireframes & Prototypes</li>
+      <li><i class="fa-solid fa-check"></i> Scalable Design Systems</li>
+      <li><i class="fa-solid fa-check"></i> Usability & Conversion Audits</li>
+    </ul>
+   </div>
+
+   <div class="w-full min-h-80 p-5 space-y-2 bg-slate-900 border border-slate-800 text-slate-100 hover:shadow-emerald-500/50 hover:shadow-2xl hover:scale-105 ease-in-out transition-transform duration-300">
+    <h2><i class="fa-solid fa-share-nodes bg-emerald-500/20 text-emerald-400 rounded-2xl text-2xl p-1 "></i></h2>
+    <h2  class="text-2xl font-bold">Full-Stack Web Apps</h2>
+     <p>Modern, cloud-ready web applications engineered with clean architecture and responsive layouts.</p>
+     <ul class="text-lg font-bold  mt-10">
+       <li><i class="fa-solid fa-check"></i> Custom APIs & Dashboards</li>
+       <li><i class="fa-solid fa-check"></i> High-Speed Frontend Architecture</li>
+       <li><i class="fa-solid fa-check"></i> Cloud Deployment & Security</li>
+     </ul>
+   </div>
+
+   <div class="w-full min-h-80 p-5 space-y-2 bg-slate-900 border border-slate-800 text-slate-100 hover:shadow-emerald-500/50 hover:shadow-2xl hover:scale-105 ease-in-out transition-transform duration-300">
+    <h2><i class="fa-solid fa-code bg-emerald-500/20 text-emerald-400 rounded-2xl text-2xl p-1 "></i></h2>
+    <h2  class="text-2xl font-bold">AI Workflow Integration</h2>
+     <p>Practical automation and smart assistants embedded directly into your daily business operations.</p>
+     <ul class="text-lg font-bold  mt-6">
+       <li><i class="fa-solid fa-check"></i> Custom AI Chat & Support Agents</li>
+       <li><i class="fa-solid fa-check"></i> Automated Data Pipelines</li>
+       <li><i class="fa-solid fa-check"></i> Internal Tooling & Analytics</li>
+     </ul>
+   </div>
+ </div>
+</section>
+
+<!-- //////////////////////////////////////////////////////////////////// -->
+
+<section class="w-full min-h-50 bg-slate-950 px-4 sm:px-8 py-12 text-slate-100 grid grid-cols-2 lg:grid-cols-4 gap-8 items-center relative">
+  <div class="text-2xl font-bold text-center">
+    <h2 class="text-4xl text-emerald-400">+45</h2>
+    <h2>Apps Shipped</h2>
+  </div>
+
+  <div class="text-2xl font-bold text-center">
+    <h2 class="text-4xl text-emerald-400">2.5M+</h2>
+    <h2>Active End Users</h2>
+  </div>
+
+  <div class="text-2xl font-bold text-center">
+    <h2 class="text-4xl text-emerald-400">+18</h2>
+    <h2>Product Builders</h2>
+  </div>
+
+  <div class="text-2xl font-bold text-center">
+    <h2 class="text-4xl text-emerald-400">98%</h2>
+    <h2>On-Time Delivery</h2>
+  </div>
+</section>
+
+<!-- //////////////////////////////////////////////////////////////////// -->
+
+<section class="w-full bg-slate-50 py-12 px-4 relative">
+ <div class="text-center text-slate-900">
+    <h2 class="font-bold text-4xl">The Builders Behind Veloce</h2>
+    <p class="">A tight-knit crew of product designers, software architects, and AI engineers</p>
+  </div>
+
+  <div class="w-full max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 py-10">
+
+    <div class="group flex flex-col w-full  bg-white border border-slate-200 rounded-2xl hover:shadow-emerald-500/20 hover:shadow-xl">
+      <div class="bg-slate-900 w-full h-50 rounded-2xl rounded-b relative ">
+        <i class="fa-solid fa-user bg-emerald-500 text-slate-950 rounded-2xl text-3xl p-2 mt-20 ml-33 absolute opacity-100 group-hover:opacity-50"></i>
+      <ul class="absolute mt-25 ml-25 opacity-0 group-hover:opacity-100 transition duration-300">
+          <li class="inline space-x-3 text-sm">
+            <i class="fa-brands fa-facebook-f bg-emerald-500 text-slate-950 rounded-2xl text-xl p-1 "></i>
+            <i class="fa-brands fa-x-twitter bg-emerald-500 text-slate-950 rounded-2xl text-xl p-1 "></i>
+            <i class="fa-brands fa-linkedin-in bg-emerald-500 text-slate-950rounded-2xl text-xl p-1 "></i>
+          </li>
+        </ul>
+    </div>
+      <div class="text-center mb-3">
+        <h2 class="font-bold text-slate-900">Dina Mansour</h2>
+        <p class="font-light text-slate-500">AI Solutions Lead</p>
+        <p class="mt-2 text-slate-600">Integrates smart automation into real workflows.</p>
+      </div>
+    </div>
+
+  <div class="group flex flex-col w-full  bg-white border border-slate-200 rounded-2xl hover:shadow-emerald-500/20 hover:shadow-xl">
+    <div class="bg-slate-900 w-full h-50 rounded-2xl rounded-b relative">
+      <i class="fa-solid fa-user bg-emerald-500 text-slate-950 rounded-2xl text-3xl p-2 mt-20 ml-33 absolute opacity-100 group-hover:opacity-50"></i>
+      <ul class="absolute mt-25 ml-25 opacity-0 group-hover:opacity-100 transition duration-300">
+          <li class="inline space-x-3 text-sm">
+            <i class="fa-brands fa-facebook-f bg-emerald-500 text-slate-950 rounded-2xl text-xl p-1 "></i>
+            <i class="fa-brands fa-x-twitter bg-emerald-500 text-slate-950 rounded-2xl text-xl p-1 "></i>
+            <i class="fa-brands fa-linkedin-in bg-emerald-500 text-slate-950 rounded-2xl text-xl p-1 "></i>
+          </li>
+        </ul>
+    </div>
+      <div class="text-center mb-3">
+        <h2 class="font-bold text-slate-900">Sami Barakat</h2>
+        <p class="font-light text-slate-500">Lead Full-Stack Engineer</p>
+        <p class="mt-2 text-slate-600">Builds fast, resilient web systems.</p>
+      </div>
+    </div>
+
+  <div class="group flex flex-col w-full  bg-white border border-slate-200 rounded-2xl  hover:shadow-emerald-500/20 hover:shadow-xl">
+    <div class="bg-slate-900 w-full h-50 rounded-2xl rounded-b relative">
+      <i class="fa-solid fa-user bg-emerald-500 text-slate-950 rounded-2xl text-3xl p-2 mt-20 ml-33 absolute opacity-100 group-hover:opacity-50"></i>
+      <ul class="absolute mt-25 ml-25 opacity-0 group-hover:opacity-100 transition duration-300">
+          <li class="inline space-x-3 text-sm">
+            <i class="fa-brands fa-facebook-f bg-emerald-500 text-slate-950 rounded-2xl text-xl p-1 "></i>
+            <i class="fa-brands fa-x-twitter bg-emerald-500 text-slate-950 rounded-2xl text-xl p-1 "></i>
+            <i class="fa-brands fa-linkedin-in bg-emerald-500 text-slate-950 rounded-2xl text-xl p-1 "></i>
+          </li>
+        </ul>
+    </div>
+      <div class="text-center mb-3">
+        <h2 class="font-bold text-slate-900">Rana Darwish</h2>
+        <p class="font-light text-slate-500">Head of UX</p>
+        <p class="mt-2 text-slate-600">Focused on clean interfaces and user research..</p>
+      </div>
+    </div>
+
+  <div class="group flex flex-col w-full  bg-white border border-slate-200 rounded-2xl hover:shadow-emerald-500/20 hover:shadow-xl">
+    <div class="bg-slate-900 w-full h-50 rounded-2xl rounded-b relative">
+      <i class="fa-solid fa-user bg-emerald-500 text-slate-950 rounded-2xl text-3xl p-2 mt-20 ml-33 absolute opacity-100 group-hover:opacity-50"></i>
+      <ul class="absolute mt-25 ml-25 opacity-0 group-hover:opacity-100 transition duration-300">
+          <li class="inline space-x-3 text-sm">
+            <i class="fa-brands fa-facebook-f bg-emerald-500 text-slate-950 rounded-2xl text-xl p-1 "></i>
+            <i class="fa-brands fa-x-twitter bg-emerald-500 text-slate-950 rounded-2xl text-xl p-1 "></i>
+            <i class="fa-brands fa-linkedin-in bg-emerald-500 text-slate-950 rounded-2xl text-xl p-1 "></i>
+          </li>
+        </ul>
+    </div>
+      <div class="text-center mb-3">
+        <h2 class="font-bold text-slate-900">Zaid Al-Khatib</h2>
+        <p class="font-light text-slate-500">Product Architect</p>
+        <p class="mt-2 text-slate-600">10 years designing scalable SaaS platforms.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- //////////////////////////////////////////////////////////////////// -->
+
+<section class="w-full bg-slate-950 py-12 px-4 sm:px-8">
+<div class="w-full max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-8 items-start">
+
+<div class="w-full min-w-0 bg-slate-900 border border-slate-800 text-slate-100 p-5 sm:p-8 space-y-5 rounded-xl">
+  <h2 class="font-bold text-xl">Let’s Talk About Your Idea</h2>
+  <input type="text" autocomlete="off" placeholder="Your Full Name" class="w-full h-12 bg-slate-800 border border-slate-700 text-white rounded-xl text-amber-50  placeholder:text-slate-400 focus:ring-4 focus:ring-emerald-500  focus:outline-none p-1 ">
+  <input type="Email" autocomlete="off" placeholder="Work Email Address"  class="bg-slate-800 border border-slate-700 text-white w-full h-12 rounded-xl text-amber-50  placeholder:text-slate-400 focus:ring-4 focus:ring-emerald-500 focus:outline-none p-1">
+  <textarea name="" id="" cols="10" rows="8" placeholder="Describe your product or timeline..." class="bg-slate-800 border border-slate-700 text-white w-full h-32 rounded-xl  pplaceholder:text-slate-400 focus:ring-4 focus:ring-emerald-500 focus:outline-none p-1 "></textarea>
+  <button class="w-full h-10 rounded-xl bg-emerald-500 text-slate-950 hover:bg-emerald-400 font-semibold">Send Inquiry</button>
+</div>
+
+<div class="w-full min-w-0 px-2 py-4 space-y-5 text-slate-100">
+    <h2 class="font-bold text-xl">Contact Information</h2>
+    <div>     
+      <h2><i class="fa-solid fa-location-dot text-1xl "></i> Address:</h2>
+      <h2>Gaza, Palestine</h2>
+    </div>
+    <div> 
+      <h2><i class="fa-solid fa-phone text-1xl "></i> Phone:</h2>
+      <h2>+970 59 123 4567</h2>
+    </div>
+    <div>
+      <h2> <i class="fa-solid fa-envelope text-1xl "></i> Email:</h2>
+      <h2>hello@nexagrow.com</h2>
+    </div>
+    <div class=" bg-gradient-to-br from-emerald-600 to-teal-800 text-white w-full h-30 rounded-xl text-center">
+      <a href="##"><i class="fa-solid fa-map text-2xl mt-12 "></i></a>
+    </div>
+</div>
+</div>
+
+</section>
+<section class="w-full bg-slate-900 border-t border-slate-800 text-slate-100 px-4 py-5 flex flex-col sm:flex-row items-center justify-between gap-4">
+  <h2 class="text-sm text-center">&copy; 2026 Veloce Studio. Crafted with precision..</h2>
+  <ul class="flex gap-4">
+    <li class="inline space-x-3 text-sm">
+      <a href="##"><i class="fa-brands fa-facebook-f opacity-50 group-hover:opacity-100"></i></a>
+      <a href="##"><i class="fa-brands fa-instagram opacity-50 group-hover:opacity-100"></i></a>
+      <a href="##"><i class="fa-brands fa-linkedin-in opacity-50 group-hover:opacity-100"></i></a>  
+      <a href="##"><i class="fa-brands fa-x-twitter opacity-50 group-hover:opacity-100"></i></a>  
+    </li>
+  </ul>
+
+</section>
+
+</body>
+</html>
